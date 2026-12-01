@@ -141,3 +141,7 @@ If the dev UI changes, re-run the capture script and the manual rebuild picks up
 - Callouts use `> [!note] ... > [!warning] ... > [!tip] ... ` syntax; the build script translates to styled blocks.
 - No em-dashes anywhere (project-wide rule); use colons, semicolons, parentheses, or restructure.
 - Canadian English throughout English documents.
+
+## License
+
+This work is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (attribution, non-commercial, share-alike). See [LICENSE](LICENSE).
